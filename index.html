@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Erin King — UX Researcher &amp; Designer</title>
 <meta name="description" content="Erin King, UX Researcher and Designer. Master of Human-Computer Interaction. Bay Area, open to remote.">
-<meta name="theme-color" content="#F5F4F1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#F5F6F7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <script>
 /* Runs before paint so the correct theme is on <html> from the first frame
@@ -46,9 +46,9 @@
 /* Light. Near-black headings, rose as the brand accent. */
 :root{
   color-scheme:light;
-  --bg:#F5F4F1; --surface:#EFEEEA; --card:#FFFFFF;
-  --line:#DEDCD6;          /* decorative dividers and image frames */
-  --line-strong:#878580;   /* outlines on controls: 3.35:1 on --bg */
+  --bg:#F5F6F7; --surface:#ECEDEF; --card:#FFFFFF;
+  --line:#E0E2E5;          /* decorative dividers and image frames */
+  --line-strong:#7F8186;   /* outlines on controls: 3.6:1 on --bg */
   --ink:#141414; --body:#57565A;
   --accent:#C2195B; --accent-deep:#9E1449; --on-accent:#FFFFFF;
   --reddit:#FF4500; --reddit-text:#C43600;  /* Reddit card only; text value is 5.4:1 on white */
@@ -309,7 +309,7 @@ section{padding:clamp(4rem,8vw,6rem) 0}
 .section-head{margin-bottom:clamp(2rem,4vw,3rem)}
 
 /* ---------- Work ---------- */
-#work{padding-top:clamp(2rem,4vw,3rem);border-top:1px solid var(--line)}
+#work{padding-top:clamp(2rem,4vw,3rem)}
 .work-grid{
   display:grid;
   grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));
@@ -382,7 +382,7 @@ section{padding:clamp(4rem,8vw,6rem) 0}
 .card.is-feature .q-text{font-size:clamp(2rem,3.2vw,3rem);line-height:1.06;letter-spacing:-.02em}
 
 /* ---------- Approach ---------- */
-.approach{background:var(--card);border-top:1px solid var(--line)}
+.approach{background:var(--card)}
 .approach .lead{
   margin:1.5rem 0 0;max-width:30ch;
   font-family:Archivo,sans-serif;font-weight:600;font-stretch:96%;
@@ -402,7 +402,6 @@ section{padding:clamp(4rem,8vw,6rem) 0}
 .row p{flex:2 1 420px;margin:0;max-width:60ch;font-size:1.125rem;text-wrap:pretty}
 
 /* ---------- Experience and skills ---------- */
-#experience{border-top:1px solid var(--line)}
 .exp-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1.5rem 3rem;margin-bottom:clamp(2rem,4vw,3rem)}
 .exp-cols{display:flex;flex-wrap:wrap;gap:3rem clamp(3rem,6vw,6rem)}
 .exp-main{flex:1.5 1 480px;min-width:0;display:flex;flex-direction:column;gap:3rem}
@@ -426,7 +425,7 @@ section{padding:clamp(4rem,8vw,6rem) 0}
 .skills dd span{white-space:nowrap}
 
 /* ---------- Contact ---------- */
-.contact{background:var(--card);border-top:1px solid var(--line)}
+.contact{background:var(--card)}
 .contact h2{
   font-family:Archivo,sans-serif;font-weight:800;font-stretch:80%;
   font-variation-settings:"wdth" 80,"wght" 800;
@@ -446,7 +445,6 @@ section{padding:clamp(4rem,8vw,6rem) 0}
 .contact-email a:hover{color:var(--accent);text-decoration-color:var(--accent)}
 .contact-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
 
-footer{border-top:1px solid var(--line)}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem;padding-block:2rem;font-size:.875rem;color:var(--body)}
 .foot a{color:var(--body);text-decoration:none}
 .foot a:hover{color:var(--accent)}
