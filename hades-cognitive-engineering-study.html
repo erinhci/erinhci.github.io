@@ -65,18 +65,19 @@ a{color:inherit}
 #case-title{overflow-wrap:break-word}
 @media (max-width:480px){
   .nav-resume{display:none !important}
-  #case-title{font-size:11.5vw !important}
+  #case-title{font-size:9vw !important}
 }
 @media (prefers-reduced-motion: reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none !important;animation:none !important}
 }
 /* Case study layout roles, shared with the Portfolio Redesign canvas. */
-.cs-wrap{max-width:1240px;margin:0 auto;padding:0 clamp(24px,4vw,48px)}
+/* a narrower column with wider margins, so text never runs edge to edge */
+.cs-wrap{max-width:1080px;margin:0 auto;padding:0 clamp(24px,6vw,96px)}
 .cs-head{padding:clamp(48px,6vw,96px) 0 clamp(32px,4vw,48px)}
 .cs-label{margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--body)}
-.cs-h1{margin:16px 0 0;max-width:16ch;font-family:Archivo,sans-serif;font-weight:800;font-stretch:82%;font-size:clamp(48px,7vw,104px);line-height:.9;letter-spacing:-.03em;text-transform:uppercase;color:var(--ink);text-wrap:balance}
-.cs-lead{margin:24px 0 0;max-width:40ch;font-family:Archivo,sans-serif;font-weight:600;font-stretch:96%;font-size:clamp(24px,2.4vw,32px);line-height:1.15;letter-spacing:-.015em;color:var(--ink);text-wrap:balance}
+.cs-h1{margin:16px 0 0;max-width:26ch;font-family:Archivo,sans-serif;font-weight:800;font-stretch:82%;font-size:clamp(34px,4.8vw,72px);line-height:.92;letter-spacing:-.025em;text-transform:uppercase;color:var(--ink);text-wrap:balance}
+.cs-lead{margin:24px 0 0;max-width:44ch;font-family:Archivo,sans-serif;font-weight:600;font-stretch:96%;font-size:clamp(19px,1.7vw,24px);line-height:1.25;letter-spacing:-.015em;color:var(--ink);text-wrap:balance}
 .cs-facts{margin:clamp(32px,4vw,48px) 0 0;padding-top:24px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px 32px}
 .cs-facts dt{margin:0 0 4px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
 .cs-facts dd{margin:0;font-size:16px}
@@ -168,7 +169,7 @@ a{color:inherit}
 <body>
 <a href="#main" class="skip">Skip to content</a>
 <header style="position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line);">
-<div style="max-width: 1240px; margin: 0 auto; padding: 12px clamp(24px, 4vw, 48px); display: flex; align-items: center; justify-content: space-between; gap: 16px;">
+<div style="max-width: 1080px; margin: 0 auto; padding: 12px clamp(24px, 6vw, 96px); display: flex; align-items: center; justify-content: space-between; gap: 16px;">
 <a href="index.html" class="pf-link nowrap" style="font-family: Archivo, sans-serif; font-weight: 800; font-stretch: 88%; font-size: 16px; letter-spacing: 0.01em; text-transform: uppercase; color: var(--ink);">Erin King</a>
 <div style="display: flex; align-items: center; gap: 8px;">
 <a href="index.html#work" class="pf-link nowrap" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; font-size: 16px; font-weight: 500; color: var(--ink);"><span aria-hidden="true">←</span> All work</a>
@@ -385,7 +386,7 @@ a{color:inherit}
 </nav>
 </main>
 <footer style="border-top: 1px solid var(--line);">
-<div style="max-width: 1240px; margin: 0 auto; padding: 32px clamp(24px, 4vw, 48px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px;">
+<div style="max-width: 1080px; margin: 0 auto; padding: 32px clamp(24px, 6vw, 96px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px;">
 <span>© 2026 Erin King</span>
 <a href="#main" class="pf-link" style="color: var(--body); text-decoration: none;">Back to top <span aria-hidden="true">↑</span></a>
 </div>
