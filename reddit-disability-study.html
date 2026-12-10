@@ -158,6 +158,11 @@ a{color:inherit}
 .cs-more .cs-tablebox{border:0;border-radius:0}
 .cs-more .cs-table caption,.cs-more .cs-table :is(th,td):first-child{padding-left:0}
 .cs-more .cs-table :is(th,td):last-child{padding-right:0}
+
+/* Theme switch: light and dark cross-fade. Element transitions are held during the fade so nothing
+   animates twice. */
+::view-transition-old(root),::view-transition-new(root){animation-duration:.55s;animation-timing-function:cubic-bezier(.4,0,.2,1)}
+.theme-swap *,.theme-swap *::before,.theme-swap *::after{transition:none !important}
 </style>
 </head>
 <body>
@@ -406,10 +411,18 @@ Took the themes back to participants to confirm they matched what they had meant
   label();
   btn.addEventListener('click', function(){
     var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
-    root.dataset.theme = next;
-    root.dataset.themeLocked = '1';
-    label();
-    root.dispatchEvent(new CustomEvent('themechange', {detail: next}));
+    var apply = function(){
+      root.dataset.theme = next;
+      root.dataset.themeLocked = '1';
+      label();
+      root.dispatchEvent(new CustomEvent('themechange', {detail: next}));
+    };
+    /* Cross-fade the whole page in one step instead of cutting. Instant for reduced motion,
+       and in browsers without view transitions. */
+    if (!document.startViewTransition || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { apply(); return; }
+    root.classList.add('theme-swap');
+    var done = function(){ root.classList.remove('theme-swap'); };
+    document.startViewTransition(apply).finished.then(done, done);
   });
 })();
 </script>
